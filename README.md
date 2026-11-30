@@ -2,16 +2,18 @@
 
 Здесь размещены готовые дистрибутивы и инструкции. Исходный код приложения хранится отдельно и не публикуется в этом репозитории.
 
-**Предварительная версия 0.2.0 Preview 1.** Перед мероприятием требуется проверка на оборудовании центра. Для скачивания не нужен вход в GitHub.
+**Предварительная версия 0.2.1 Preview 2.** Перед мероприятием требуется проверка на оборудовании центра. Для скачивания не нужен вход в GitHub.
+
+В этой версии исправлено зависание переводов на первой фразе. Если установлена версия 0.2.0, закройте её и распакуйте новый архив в отдельную папку.
 
 ## Скачать
 
-- [Windows 10/11 x64](https://github.com/clvn77/Subtitler-downloads/releases/download/v0.2.0-preview.1/Subtitler-0.2.0-Windows-x64.zip)
-- [MacBook Apple Silicon M1 и новее](https://github.com/clvn77/Subtitler-downloads/releases/download/v0.2.0-preview.1/Subtitler-0.2.0-macOS-arm64.zip)
-- [MacBook Intel](https://github.com/clvn77/Subtitler-downloads/releases/download/v0.2.0-preview.1/Subtitler-0.2.0-macOS-x64.zip)
-- [PDF инструкция Windows и Azure со скриншотами](https://github.com/clvn77/Subtitler-downloads/releases/download/v0.2.0-preview.1/Subtitler-Windows-Azure-Guide-RU.pdf)
+- [Windows 10/11 x64](https://github.com/clvn77/Subtitler-downloads/releases/download/v0.2.1-preview.2/Subtitler-0.2.1-Windows-x64.zip)
+- [MacBook Apple Silicon M1 и новее](https://github.com/clvn77/Subtitler-downloads/releases/download/v0.2.1-preview.2/Subtitler-0.2.1-macOS-arm64.zip)
+- [MacBook Intel](https://github.com/clvn77/Subtitler-downloads/releases/download/v0.2.1-preview.2/Subtitler-0.2.1-macOS-x64.zip)
+- [PDF инструкция Windows и Azure со скриншотами](https://github.com/clvn77/Subtitler-downloads/releases/download/v0.2.1-preview.2/Subtitler-Windows-Azure-Guide-RU.pdf)
 
-[Страница предварительного релиза](https://github.com/clvn77/Subtitler-downloads/releases/tag/v0.2.0-preview.1) — архивы, контрольные суммы SHA-256 и инструкция.
+[Страница предварительного релиза](https://github.com/clvn77/Subtitler-downloads/releases/tag/v0.2.1-preview.2) — архивы, контрольные суммы SHA-256 и инструкция.
 
 ## Windows
 
