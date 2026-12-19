@@ -2,24 +2,26 @@
 
 Здесь размещены готовые дистрибутивы и инструкции. Исходный код приложения хранится отдельно и не публикуется в этом репозитории.
 
-**Предварительная версия 0.2.1 Preview 2.** Перед мероприятием требуется проверка на оборудовании центра. Для скачивания не нужен вход в GitHub.
+**Предварительная версия 0.2.1 Preview 3.** Перед мероприятием требуется проверка на оборудовании центра. Для скачивания не нужен вход в GitHub.
 
-В этой версии исправлено зависание переводов на первой фразе. Если установлена версия 0.2.0, закройте её и распакуйте новый архив в отдельную папку.
+В новой панели распознанная речь и оба перевода видны одновременно. Настройки открываются слева. В разделе «Речь» появились режимы «Точный», «Сбалансированный» (по умолчанию) и «Быстрый». Индикатор задержки измеряет время от первого черновика до отправки перевода зрителям.
+
+Перед обновлением выгрузите словарь в XLSX. Закройте старое приложение и его вкладки, распакуйте архив в отдельную папку и обновите ярлык. Номер в приложении остался 0.2.1. Чтобы проверить обновление, откройте «Настройки → Словарь» и найдите кнопку «Скачать шаблон XLSX».
 
 ## Скачать
 
-- [Windows 10/11 x64](https://github.com/clvn77/Subtitler-downloads/releases/download/v0.2.1-preview.2/Subtitler-0.2.1-Windows-x64.zip)
-- [MacBook Apple Silicon M1 и новее](https://github.com/clvn77/Subtitler-downloads/releases/download/v0.2.1-preview.2/Subtitler-0.2.1-macOS-arm64.zip)
-- [MacBook Intel](https://github.com/clvn77/Subtitler-downloads/releases/download/v0.2.1-preview.2/Subtitler-0.2.1-macOS-x64.zip)
-- [PDF инструкция Windows и Azure со скриншотами](https://github.com/clvn77/Subtitler-downloads/releases/download/v0.2.1-preview.2/Subtitler-Windows-Azure-Guide-RU.pdf)
+- [Windows 10/11 x64](https://github.com/clvn77/Subtitler-downloads/releases/download/v0.2.1-preview.3/Subtitler-0.2.1-Windows-x64.zip)
+- [MacBook Apple Silicon M1 и новее](https://github.com/clvn77/Subtitler-downloads/releases/download/v0.2.1-preview.3/Subtitler-0.2.1-macOS-arm64.zip)
+- [MacBook Intel](https://github.com/clvn77/Subtitler-downloads/releases/download/v0.2.1-preview.3/Subtitler-0.2.1-macOS-x64.zip)
+- [PDF инструкция Windows и Azure со скриншотами](https://github.com/clvn77/Subtitler-downloads/releases/download/v0.2.1-preview.3/Subtitler-Windows-Azure-Guide-RU.pdf)
 
-[Страница предварительного релиза](https://github.com/clvn77/Subtitler-downloads/releases/tag/v0.2.1-preview.2) — архивы, контрольные суммы SHA-256 и инструкция.
+[Страница предварительного релиза](https://github.com/clvn77/Subtitler-downloads/releases/tag/v0.2.1-preview.3) — архивы, контрольные суммы SHA-256 и инструкция.
 
 ## Windows
 
 Распакуйте ZIP целиком в постоянную папку. Откройте `Install-shortcut.vbs`, чтобы создать ярлык, либо запустите `Subtitler.exe`. Не удаляйте `_internal`. Устанавливать Python и редактировать .env не нужно.
 
-При первом запуске введите собственный ключ Azure Speech и код региона в панели и нажмите «Проверить и сохранить подключение». Ключ хранится локально в системном хранилище пользователя. Выберите микрофон, откройте экран зрителей и начните перевод.
+При первом запуске введите собственный ключ Azure Speech и код региона в разделе «Настройки → Azure» и нажмите «Проверить и сохранить подключение». Ключ хранится локально в системном хранилище пользователя. Выберите микрофон, откройте экран зрителей и начните перевод.
 
 ## MacBook
 
